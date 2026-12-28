@@ -1,0 +1,26 @@
+{
+  "username": "saiesh10",
+  "name": "Saiesh Upardekar",
+  "accent": "#d7ff3c",
+  "roles": ["CSE student", "full-stack developer", "system design"],
+  "chips": ["@saiesh10", "always building"],
+  "headlines": [
+    "Building real-world solutions, one commit at a time.",
+    "Projects in accessibility, finance and safety.",
+    "Learning backend architecture and DSA."
+  ],
+  "about": "Computer Science student focused on full-stack development and system design. I build real-world projects, from welfare access for citizens with disabilities to personal finance, mine compliance and poultry health screening.",
+  "now": "building Lab-Sync, a lab coordination system for students and faculty.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "saiesh-upardekar", "url": "https://www.linkedin.com/in/saiesh-upardekar-0b606b326"},
+    {"kind": "email", "label": "Email", "handle": "upardekarsaiesh", "url": "mailto:upardekarsaiesh@gmail.com"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "DivyangSetu", "description": "Apply for disability welfare schemes by gesture, voice or document scan.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Munshi-Personal-Finance-Coach", "description": "Private finance coach that turns bank SMS into spending insights and plans.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "KhanRakshak", "description": "Team prototype for mine compliance, inspections and field reporting.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "aerovet", "description": "CNN prototype that screens poultry calls as healthy, unhealthy or noise.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["c", "cpp", "py", "js", "react", "nextjs", "nodejs", "express", "fastapi", "postgres", "mongodb", "git"]
+}

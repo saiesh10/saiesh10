@@ -1,89 +1,35 @@
-<h1 align="center">Hi, I'm Saiesh 👋</h1>
-
-<h3 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Full+Stack+Web+Developer;Building+Real-World+Projects;Learning+System+Design" alt="Typing SVG" />
-  </a>
-</h3>
-
 <p align="center">
-  <i>"Building real-world solutions, one commit at a time."</i>
-</p>
-
-<br>
-
-## 👨‍💻 About Me
-
-- 🎓 Computer Science student focused on **full-stack development** and **system design**
-- ⚡ Currently building **Lab-Sync** — a lab coordination system for students & faculty
-- 🌱 Deepening my knowledge of backend architecture, DSA, and scalable design
-- 🎯 2026 goal: ship 3+ production-grade projects and contribute to open source
-
-<br>
-
-## 🧰 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,js,html,css,react,nodejs,express,mongodb,git,vscode,figma" />
-</p>
-
-<br>
-
-## 📌 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| 🔹 **[Lab-Sync](https://github.com/saiesh10/Lab-Sync)** | Streamlined lab scheduling & coordination system for students and faculty | React · Node.js · MongoDB |
-| 🔹 **[TestBuddy](https://github.com/zb8ne/TestBuddy)** | AI-assisted testing/study companion tool | TypeScript · Java · Docker |
-| 🔹 **[Attendance Management System](https://github.com/saiesh10/attendence-managment-system-workshop-)** | Workshop project for tracking and managing attendance | JavaScript · CSS · HTML |
-| 🔹 **[VerifySphere AI](https://github.com/zb8ne/verifysphere-ai)** | AI-powered verification system | TypeScript · Java · Docker |
-| 🔹 *More projects coming soon* | — | — |
-
-<br>
-
-## 🚀 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saiesh10&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saiesh10&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="assets/hero.svg" width="100%" alt="Saiesh Upardekar. CSE student / full-stack developer / system design.">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saiesh10&theme=tokyonight&hide_border=true" />
-</p>
-
-<br>
-
-## 📈 Currently Improving
-
-- 📊 Consistency in coding & commit discipline
-- ⚙️ Backend architecture and full-stack systems
-- 🧠 Data Structures & Algorithms
-
-<br>
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=saiesh10&theme=tokyonight&no-frame=true&margin-w=10&row=1" />
-</p>
-
-<br>
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/saiesh-upardekar-0b606b326"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="mailto:upardekarsaiesh@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail" /></a>
-  <a href="https://github.com/saiesh10"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github" /></a>
-</p>
-
-<br>
-
-<p align="center">
-  <i>💡 "Consistency beats motivation."</i>
+  <img src="assets/about.svg" width="100%" alt="Building real-world solutions, one commit at a time. Projects in accessibility, finance and safety. Learning backend architecture and DSA. Computer Science student focused on full-stack development and system design. I build real-world projects, from welfare access for citizens with disabilities to personal finance, mine compliance and poultry health screening. Right now: building Lab-Sync, a lab coordination system for students and faculty.">
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=saiesh10&style=flat-square&color=58A6FF" alt="profile views" />
+  <a href="https://www.linkedin.com/in/saiesh-upardekar-0b606b326"><img src="assets/link-1.svg" width="48%" alt="LinkedIn saiesh-upardekar"></a>
+  <a href="mailto:upardekarsaiesh@gmail.com"><img src="assets/link-2.svg" width="48%" alt="Email upardekarsaiesh"></a>
+</p>
+
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
+
+<p align="center">
+  <a href="https://github.com/saiesh10/DivyangSetu"><img src="assets/project-1.svg" width="49%" alt="DivyangSetu: Apply for disability welfare schemes by gesture, voice or document scan."></a>
+  <a href="https://github.com/saiesh10/Munshi-Personal-Finance-Coach"><img src="assets/project-2.svg" width="49%" alt="Munshi-Personal-Finance-Coach: Private finance coach that turns bank SMS into spending insights and plans."></a>
+  <a href="https://github.com/saiesh10/KhanRakshak"><img src="assets/project-3.svg" width="49%" alt="KhanRakshak: Team prototype for mine compliance, inspections and field reporting."></a>
+  <a href="https://github.com/saiesh10/aerovet"><img src="assets/project-4.svg" width="49%" alt="aerovet: CNN prototype that screens poultry calls as healthy, unhealthy or noise."></a>
+</p>
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: c, cpp, py, js, react, nextjs, nodejs, express, fastapi, postgres, mongodb, git">
+</p>
+
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="saiesh10's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of saiesh10's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
 </p>
